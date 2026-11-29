@@ -50,9 +50,9 @@ Plan for about 5 hours of real work. Please don't spend a week on this. If you r
 
 ## What to send us
 
-Submit these through your candidate page:
+Email all of these to **patelharshil@scholera-inc.com** in one email, with the subject `Data Engineering take-home: <your name>`:
 
-1. **A link to your repo**, public or shared with us. Keep your commit history; we read it. It should have your code or queries, `grades.csv`, `explanations.md`, `student_view.md`, `professor_view.md`, and `reply_to_professor.md`.
+1. **A link to your repo.** Make it public, and keep your commit history; we read it. It should have your code or queries, `grades.csv`, `explanations.md`, `student_view.md`, `professor_view.md`, and `reply_to_professor.md`.
 2. **A short `REPORT.md`**, two pages at most: the data problems you found, how you checked your grades, and anything you decided not to do.
 3. **A demo video**, described below.
 
@@ -72,7 +72,7 @@ Cover these, in this order:
 6. **One thing your AI tool got wrong (30 sec).** Show it. How did you notice?
 7. **What you wouldn't show (15 sec).** What did you leave out of the student or professor page on purpose, and why?
 
-Upload it anywhere we can watch without signing in, like Loom, unlisted YouTube, or Google Drive with link sharing on.
+Upload it anywhere we can watch without signing in, like Loom, unlisted YouTube, or Google Drive with link sharing on, and put the link in your email to patelharshil@scholera-inc.com.
 
 ## Questions
 
