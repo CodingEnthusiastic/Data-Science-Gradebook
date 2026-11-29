@@ -15,6 +15,8 @@ There's no single right answer. We care more about how you check your work than 
 
 ## Setup
 
+**Start by making your own copy:** click **Use this template** at the top of this page, then clone your copy. Don't fork this repo, and don't push to it.
+
 ```bash
 pip install duckdb
 python starter.py
