@@ -48,7 +48,7 @@ Use Claude Code, Cursor, or any other AI tool you like. We expect you to. Just c
 
 ## Time
 
-Plan for about 5 hours of real work. Please don't spend a week on this. If you run out of time, tell us what you'd do next.
+Plan for about 5 hours of real work. You have 4 days, so you don't need to do it all in one sitting. If you run out of time, tell us what you'd do next.
 
 ## What to send us
 
